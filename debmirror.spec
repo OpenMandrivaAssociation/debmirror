@@ -1,6 +1,6 @@
 %define name	debmirror
 %define version 2.7
-%define release 3
+%define release 4
 
 Name:		%{name}
 Version:	%{version}
